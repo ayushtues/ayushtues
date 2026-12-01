@@ -28,8 +28,8 @@
 ---
 
 ### :man_technologist: About Me :
-I am a Deep Learning Enthusiast from India.
-- :telescope: I’m working as a Deep Learning Consultant at [Smallest.ai](https://smallest.ai), trying to help machines speak!
+I am a first year Masters in Robotics student at CMU working on robot learning and manipulation!.
+- :telescope: Previously I worked as a research engineer at [Smallest.ai](https://smallest.ai), Gan.ai and Microsoft trying to help machines speak and see!
 
 - :seedling: Exploring Technical Content Writing at   [![Gmail Badge](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ayushtues) and Creating Youtube Videos explaining DL Research Papers at   [![Gmail Badge](https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCGEWHZv8Gn10Lk56PzCeFMA)
 
